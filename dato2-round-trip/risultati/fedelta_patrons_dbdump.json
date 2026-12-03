@@ -1,0 +1,464 @@
+{
+  "totale_record_originali": 60,
+  "totale_record_esportati": 60,
+  "record_non_ritrovati": [],
+  "per_campo": {
+    "cardnumber": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "surname": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "firstname": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "categorycode": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "branchcode": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "dateofbirth": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "address": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "city": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "zipcode": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "phone": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "email": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "patron_attributes": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "sms_provider_note": {
+      "intatto": 0,
+      "degradato": 0,
+      "perso": 60
+    },
+    "guarantor_id": {
+      "intatto": 0,
+      "degradato": 0,
+      "perso": 17
+    }
+  },
+  "dettaglio_perdite": [
+    {
+      "chiave": "KFTU00001",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00002",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00003",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00004",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00005",
+      "campo": "guarantor_id",
+      "valore": "KFTU00002"
+    },
+    {
+      "chiave": "KFTU00005",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00006",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00007",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00008",
+      "campo": "guarantor_id",
+      "valore": "KFTU00001"
+    },
+    {
+      "chiave": "KFTU00008",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00009",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00010",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00011",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00012",
+      "campo": "guarantor_id",
+      "valore": "KFTU00002"
+    },
+    {
+      "chiave": "KFTU00012",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00013",
+      "campo": "guarantor_id",
+      "valore": "KFTU00011"
+    },
+    {
+      "chiave": "KFTU00013",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00014",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00015",
+      "campo": "guarantor_id",
+      "valore": "KFTU00011"
+    },
+    {
+      "chiave": "KFTU00015",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00016",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00017",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00018",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00019",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00020",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00021",
+      "campo": "guarantor_id",
+      "valore": "KFTU00007"
+    },
+    {
+      "chiave": "KFTU00021",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00022",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00023",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00024",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00025",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00026",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00027",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00028",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00029",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00030",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00031",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00032",
+      "campo": "guarantor_id",
+      "valore": "KFTU00007"
+    },
+    {
+      "chiave": "KFTU00032",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00033",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00034",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00035",
+      "campo": "guarantor_id",
+      "valore": "KFTU00024"
+    },
+    {
+      "chiave": "KFTU00035",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00036",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00037",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00038",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00039",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00040",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00041",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00042",
+      "campo": "guarantor_id",
+      "valore": "KFTU00017"
+    },
+    {
+      "chiave": "KFTU00042",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00043",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00044",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00045",
+      "campo": "guarantor_id",
+      "valore": "KFTU00017"
+    },
+    {
+      "chiave": "KFTU00045",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00046",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00047",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00048",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00049",
+      "campo": "guarantor_id",
+      "valore": "KFTU00037"
+    },
+    {
+      "chiave": "KFTU00049",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00050",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00051",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00052",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00053",
+      "campo": "guarantor_id",
+      "valore": "KFTU00024"
+    },
+    {
+      "chiave": "KFTU00053",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00054",
+      "campo": "guarantor_id",
+      "valore": "KFTU00017"
+    },
+    {
+      "chiave": "KFTU00054",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00055",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00056",
+      "campo": "guarantor_id",
+      "valore": "KFTU00019"
+    },
+    {
+      "chiave": "KFTU00056",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00057",
+      "campo": "guarantor_id",
+      "valore": "KFTU00051"
+    },
+    {
+      "chiave": "KFTU00057",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00058",
+      "campo": "guarantor_id",
+      "valore": "KFTU00051"
+    },
+    {
+      "chiave": "KFTU00058",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00059",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00060",
+      "campo": "guarantor_id",
+      "valore": "KFTU00028"
+    },
+    {
+      "chiave": "KFTU00060",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    }
+  ]
+}

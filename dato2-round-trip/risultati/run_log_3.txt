@@ -1,0 +1,82 @@
+== 2026-09-23T23:02:14+02:00
+campione: biblionumber 21648-22147 (500 record)
+== A. export_records.pl: aiuto e tentativo con errori visibili
+    export_records.pl [-h|--help] [--format=format] [--date=datetime]
+    [--record-type=TYPE] [--dont_export_items] [--deleted_barcodes]
+    [--clean] [--id_list_file=PATH] --filename=outputfile
+    --format
+         --format=FORMAT        FORMAT is either 'xml', 'csv' (biblio records only) or 'marc' (default).
+    --record-type
+         --record-type=TYPE     TYPE is 'bibs' or 'auths'.
+    --dont_export_items
+         --dont_export_items    If enabled, the item infos won't be exported.
+    --filename
+         --filename=FILENAME   FILENAME used to export the data.
+    --starting_authid
+         --starting_authid=ID  Export authorities with authid >= ID
+    --ending_authid
+         --ending_authid=ID    Export authorities with authid <= ID
+    --starting_biblionumber
+         --starting_biblionumber=ID  Export biblio with biblionumber >= ID
+    --ending_biblionumber
+         --ending_biblionumber=ID    Export biblio with biblionumber <= ID
+    --starting_callnumber
+         --starting_callnumber=CALLNUMBER Export biblio with callnumber >=CALLNUMBER
+    --ending_callnumber
+         --ending_callnumber=CALLNUMBER Export biblio with callnumber <=CALLNUMBER
+         --starting_accession=DATE      Export biblio with an item accessionned after DATE
+        report must select authid and you must define --record-type=auths
+cartella di lavoro: /tmp/tmp.uDy18S7bk5 (utente kohadev-koha)
+exit=0
+total 908
+-rw-rw-r-- 1 kohadev-koha kohadev-koha 927290 Sep 23 21:02 biblio_koha.xml
+record in data/biblio_koha.xml:      500
+== A2. Copia di riserva: record MARCXML così come salvati da Koha (biblio_metadata)
+record in data/biblio_koha_dbmetadata.xml:      500
+== B. Anagrafiche, secondo tentativo
+categorie usate dal campione e significato in Koha:
+A	A	Adulti (test KFT)
+J	C	Juvenile
+P	A	Pubblico (test KFT)
+S	S	Staff
+borrowerRelationship -> uso 'father' per i garanti
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 9.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 13.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 14.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 16.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 22.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 33.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 36.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 43.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 46.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 50.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 54.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 55.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 57.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 58.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 59.
+[A required column value was not provided] at /kohadevbox/koha/Koha/Object.pm line 176, <$handle> line 61.
+
+Import complete:
+Imported:    56
+Overwritten: 0
+Skipped:     4
+Invalid:     0
+Total:       60
+
+exit=0
+utenti del campione in Koha: 60 / 60
+attributi estesi: 60 / 120
+relazioni garante: 0
+== C. Export anagrafiche con lo strumento ufficiale (misc/export_borrowers.pl)
+exit/stderr:
+5:privacy_guarantor_fines
+26:privacy_guarantor_checkouts
+32:cardnumber
+39:sms_provider_id
+48:smsalertnumber
+73:relationship
+righe KFTU nell'export: 60
+== D. Dump DB anagrafiche (con garante e attributi)
+      60 report/patrons_koha_dbdump.tsv
+== FINE 2026-09-23T23:02:20+02:00

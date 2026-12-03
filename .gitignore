@@ -1,0 +1,6 @@
+# Output generati quando si rifà il test
+dato2-round-trip/report/
+dato2-round-trip/data/*_koha.*
+dato2-round-trip/data/*_koha_*
+__pycache__/
+.DS_Store

@@ -1,0 +1,38 @@
+[
+  {
+    "group": "group_a_semplici",
+    "count": 250,
+    "start_id": "KFT-00001",
+    "end_id": "KFT-00250"
+  },
+  {
+    "group": "group_b_serie_analitici",
+    "count": 80,
+    "start_id": "KFT-00251",
+    "end_id": "KFT-00330"
+  },
+  {
+    "group": "group_c_enti_relatori",
+    "count": 60,
+    "start_id": "KFT-00331",
+    "end_id": "KFT-00390"
+  },
+  {
+    "group": "group_d_allegati_digitali",
+    "count": 50,
+    "start_id": "KFT-00391",
+    "end_id": "KFT-00440"
+  },
+  {
+    "group": "group_e_campi_locali",
+    "count": 40,
+    "start_id": "KFT-00441",
+    "end_id": "KFT-00480"
+  },
+  {
+    "group": "group_f_edge_cases",
+    "count": 20,
+    "start_id": "KFT-00481",
+    "end_id": "KFT-00500"
+  }
+]

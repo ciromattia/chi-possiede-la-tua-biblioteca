@@ -1,0 +1,764 @@
+{
+  "totale_record_originali": 60,
+  "totale_record_esportati": 113,
+  "record_non_ritrovati": [],
+  "per_campo": {
+    "cardnumber": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "surname": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "firstname": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "categorycode": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "branchcode": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "dateofbirth": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "address": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "city": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "zipcode": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "phone": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "email": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "patron_attributes": {
+      "intatto": 0,
+      "degradato": 0,
+      "perso": 60
+    },
+    "sms_provider_note": {
+      "intatto": 0,
+      "degradato": 0,
+      "perso": 60
+    },
+    "guarantor_id": {
+      "intatto": 0,
+      "degradato": 0,
+      "perso": 17
+    }
+  },
+  "dettaglio_perdite": [
+    {
+      "chiave": "KFTU00001",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:960876"
+    },
+    {
+      "chiave": "KFTU00001",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00002",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:148763"
+    },
+    {
+      "chiave": "KFTU00002",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00003",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:800004"
+    },
+    {
+      "chiave": "KFTU00003",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00004",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:496330"
+    },
+    {
+      "chiave": "KFTU00004",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00005",
+      "campo": "guarantor_id",
+      "valore": "KFTU00002"
+    },
+    {
+      "chiave": "KFTU00005",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:244003"
+    },
+    {
+      "chiave": "KFTU00005",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00006",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:755609"
+    },
+    {
+      "chiave": "KFTU00006",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00007",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:554997"
+    },
+    {
+      "chiave": "KFTU00007",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00008",
+      "campo": "guarantor_id",
+      "valore": "KFTU00001"
+    },
+    {
+      "chiave": "KFTU00008",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:481425"
+    },
+    {
+      "chiave": "KFTU00008",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00009",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:587893"
+    },
+    {
+      "chiave": "KFTU00009",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00010",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:733636"
+    },
+    {
+      "chiave": "KFTU00010",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00011",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:473654"
+    },
+    {
+      "chiave": "KFTU00011",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00012",
+      "campo": "guarantor_id",
+      "valore": "KFTU00002"
+    },
+    {
+      "chiave": "KFTU00012",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:513768"
+    },
+    {
+      "chiave": "KFTU00012",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00013",
+      "campo": "guarantor_id",
+      "valore": "KFTU00011"
+    },
+    {
+      "chiave": "KFTU00013",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:858267"
+    },
+    {
+      "chiave": "KFTU00013",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00014",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:360415"
+    },
+    {
+      "chiave": "KFTU00014",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00015",
+      "campo": "guarantor_id",
+      "valore": "KFTU00011"
+    },
+    {
+      "chiave": "KFTU00015",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:430667"
+    },
+    {
+      "chiave": "KFTU00015",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00016",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:212232"
+    },
+    {
+      "chiave": "KFTU00016",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00017",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:329621"
+    },
+    {
+      "chiave": "KFTU00017",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00018",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:773947"
+    },
+    {
+      "chiave": "KFTU00018",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00019",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:946955"
+    },
+    {
+      "chiave": "KFTU00019",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00020",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:994262"
+    },
+    {
+      "chiave": "KFTU00020",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00021",
+      "campo": "guarantor_id",
+      "valore": "KFTU00007"
+    },
+    {
+      "chiave": "KFTU00021",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:915236"
+    },
+    {
+      "chiave": "KFTU00021",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00022",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:407421"
+    },
+    {
+      "chiave": "KFTU00022",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00023",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:984037"
+    },
+    {
+      "chiave": "KFTU00023",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00024",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:518316"
+    },
+    {
+      "chiave": "KFTU00024",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00025",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:717925"
+    },
+    {
+      "chiave": "KFTU00025",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00026",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:693618"
+    },
+    {
+      "chiave": "KFTU00026",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00027",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:661255"
+    },
+    {
+      "chiave": "KFTU00027",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00028",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:261344"
+    },
+    {
+      "chiave": "KFTU00028",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00029",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:183235"
+    },
+    {
+      "chiave": "KFTU00029",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00030",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:565532"
+    },
+    {
+      "chiave": "KFTU00030",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00031",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:382974"
+    },
+    {
+      "chiave": "KFTU00031",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00032",
+      "campo": "guarantor_id",
+      "valore": "KFTU00007"
+    },
+    {
+      "chiave": "KFTU00032",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:351564"
+    },
+    {
+      "chiave": "KFTU00032",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00033",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:252568"
+    },
+    {
+      "chiave": "KFTU00033",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00034",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:218812"
+    },
+    {
+      "chiave": "KFTU00034",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00035",
+      "campo": "guarantor_id",
+      "valore": "KFTU00024"
+    },
+    {
+      "chiave": "KFTU00035",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:998045"
+    },
+    {
+      "chiave": "KFTU00035",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00036",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:789189"
+    },
+    {
+      "chiave": "KFTU00036",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00037",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:986503"
+    },
+    {
+      "chiave": "KFTU00037",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00038",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:491825"
+    },
+    {
+      "chiave": "KFTU00038",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00039",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:528484"
+    },
+    {
+      "chiave": "KFTU00039",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00040",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:465874"
+    },
+    {
+      "chiave": "KFTU00040",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00041",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:230507"
+    },
+    {
+      "chiave": "KFTU00041",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00042",
+      "campo": "guarantor_id",
+      "valore": "KFTU00017"
+    },
+    {
+      "chiave": "KFTU00042",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:641867"
+    },
+    {
+      "chiave": "KFTU00042",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00043",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:378588"
+    },
+    {
+      "chiave": "KFTU00043",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00044",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:694416"
+    },
+    {
+      "chiave": "KFTU00044",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00045",
+      "campo": "guarantor_id",
+      "valore": "KFTU00017"
+    },
+    {
+      "chiave": "KFTU00045",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:496752"
+    },
+    {
+      "chiave": "KFTU00045",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00046",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:592551"
+    },
+    {
+      "chiave": "KFTU00046",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00047",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:322127"
+    },
+    {
+      "chiave": "KFTU00047",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00048",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:613828"
+    },
+    {
+      "chiave": "KFTU00048",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00049",
+      "campo": "guarantor_id",
+      "valore": "KFTU00037"
+    },
+    {
+      "chiave": "KFTU00049",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:743111"
+    },
+    {
+      "chiave": "KFTU00049",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00050",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:231048"
+    },
+    {
+      "chiave": "KFTU00050",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00051",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:232066"
+    },
+    {
+      "chiave": "KFTU00051",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00052",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:874138"
+    },
+    {
+      "chiave": "KFTU00052",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00053",
+      "campo": "guarantor_id",
+      "valore": "KFTU00024"
+    },
+    {
+      "chiave": "KFTU00053",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:365112"
+    },
+    {
+      "chiave": "KFTU00053",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00054",
+      "campo": "guarantor_id",
+      "valore": "KFTU00017"
+    },
+    {
+      "chiave": "KFTU00054",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:577157"
+    },
+    {
+      "chiave": "KFTU00054",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00055",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:447071"
+    },
+    {
+      "chiave": "KFTU00055",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00056",
+      "campo": "guarantor_id",
+      "valore": "KFTU00019"
+    },
+    {
+      "chiave": "KFTU00056",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:105905"
+    },
+    {
+      "chiave": "KFTU00056",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00057",
+      "campo": "guarantor_id",
+      "valore": "KFTU00051"
+    },
+    {
+      "chiave": "KFTU00057",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:132741"
+    },
+    {
+      "chiave": "KFTU00057",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00058",
+      "campo": "guarantor_id",
+      "valore": "KFTU00051"
+    },
+    {
+      "chiave": "KFTU00058",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:si;TESSERA_REGIONALE:449467"
+    },
+    {
+      "chiave": "KFTU00058",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00059",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:616931"
+    },
+    {
+      "chiave": "KFTU00059",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    },
+    {
+      "chiave": "KFTU00060",
+      "campo": "guarantor_id",
+      "valore": "KFTU00028"
+    },
+    {
+      "chiave": "KFTU00060",
+      "campo": "patron_attributes",
+      "valore": "CONSENSO_NEWSLETTER:no;TESSERA_REGIONALE:961888"
+    },
+    {
+      "chiave": "KFTU00060",
+      "campo": "sms_provider_note",
+      "valore": "preferenza canale: SMS (fornitore locale non piu' attivo)"
+    }
+  ]
+}

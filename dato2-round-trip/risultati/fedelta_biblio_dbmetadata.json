@@ -1,0 +1,228 @@
+{
+  "totale_record_originali": 500,
+  "totale_record_esportati": 500,
+  "record_non_ritrovati": [],
+  "per_gruppo": {
+    "group_a_semplici": {
+      "intatto": 4667,
+      "degradato": 250,
+      "perso": 0
+    },
+    "group_b_serie_analitici": {
+      "intatto": 1890,
+      "degradato": 80,
+      "perso": 0
+    },
+    "group_c_enti_relatori": {
+      "intatto": 1599,
+      "degradato": 60,
+      "perso": 0
+    },
+    "group_d_allegati_digitali": {
+      "intatto": 1076,
+      "degradato": 50,
+      "perso": 0
+    },
+    "group_e_campi_locali": {
+      "intatto": 908,
+      "degradato": 40,
+      "perso": 0
+    },
+    "group_f_edge_cases": {
+      "intatto": 471,
+      "degradato": 20,
+      "perso": 0
+    }
+  },
+  "per_campo": {
+    "001$_": {
+      "intatto": 0,
+      "degradato": 500,
+      "perso": 0
+    },
+    "801$a": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "801$b": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "801$c": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "200$a": {
+      "intatto": 540,
+      "degradato": 0,
+      "perso": 0
+    },
+    "200$e": {
+      "intatto": 329,
+      "degradato": 0,
+      "perso": 0
+    },
+    "200$f": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "700$a": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "700$b": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "700$4": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "210$a": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "210$c": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "210$d": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "215$a": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "215$c": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "215$d": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "010$a": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "606$a": {
+      "intatto": 540,
+      "degradato": 0,
+      "perso": 0
+    },
+    "676$a": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "676$v": {
+      "intatto": 500,
+      "degradato": 0,
+      "perso": 0
+    },
+    "461$1": {
+      "intatto": 80,
+      "degradato": 0,
+      "perso": 0
+    },
+    "461$t": {
+      "intatto": 80,
+      "degradato": 0,
+      "perso": 0
+    },
+    "461$v": {
+      "intatto": 80,
+      "degradato": 0,
+      "perso": 0
+    },
+    "225$a": {
+      "intatto": 80,
+      "degradato": 0,
+      "perso": 0
+    },
+    "225$v": {
+      "intatto": 80,
+      "degradato": 0,
+      "perso": 0
+    },
+    "710$a": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "710$4": {
+      "intatto": 60,
+      "degradato": 0,
+      "perso": 0
+    },
+    "702$a": {
+      "intatto": 120,
+      "degradato": 0,
+      "perso": 0
+    },
+    "702$b": {
+      "intatto": 120,
+      "degradato": 0,
+      "perso": 0
+    },
+    "702$4": {
+      "intatto": 120,
+      "degradato": 0,
+      "perso": 0
+    },
+    "856$u": {
+      "intatto": 71,
+      "degradato": 0,
+      "perso": 0
+    },
+    "856$z": {
+      "intatto": 71,
+      "degradato": 0,
+      "perso": 0
+    },
+    "909$a": {
+      "intatto": 40,
+      "degradato": 0,
+      "perso": 0
+    },
+    "909$x": {
+      "intatto": 40,
+      "degradato": 0,
+      "perso": 0
+    },
+    "909$d": {
+      "intatto": 40,
+      "degradato": 0,
+      "perso": 0
+    },
+    "011$a": {
+      "intatto": 20,
+      "degradato": 0,
+      "perso": 0
+    },
+    "300$a": {
+      "intatto": 40,
+      "degradato": 0,
+      "perso": 0
+    }
+  },
+  "id_001_sopravvissuto": 0,
+  "id_001_totale": 500,
+  "appaiati_per_titolo": 500,
+  "dettaglio_perdite": []
+}
